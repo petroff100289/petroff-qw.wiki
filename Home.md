@@ -1,5 +1,5 @@
 
-![logo-removebg-preview](https://github.com/user-attachments/assets/ae2d37b9-79e4-4195-b736-905dbe10c72a)
+![bg](https://github.com/user-attachments/assets/70d22bd6-2035-45fd-81b3-72cc5a9ac2e8)
 
 ![title](https://github.com/user-attachments/assets/9091a93a-2b07-4d56-ac8c-0217a7b932aa)
 
